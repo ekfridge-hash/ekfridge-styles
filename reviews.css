@@ -1,0 +1,11 @@
+.kl_reviews_submission__container input,
+.kl_reviews_submission__container textarea {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border-color: #c9a84c !important;
+}
+
+.kl_reviews_submission__container input::placeholder,
+.kl_reviews_submission__container textarea::placeholder {
+  color: #888888 !important;
+}
